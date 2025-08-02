@@ -1,0 +1,31 @@
+.mm{margin-left: 200px;}
+.nmnm{margin-top: 20px;}
+.k{height: 120px;width: 120px;margin-left: 140px;margin-top: 20px;}
+.j{margin-left: 50px;}
+.way{background-color: green;width: 500px;height: 300px;}
+.href{color:rgb(146, 255, 70);font-size: 30px;}
+.way2{font-size: larger;margin-left: 180px;color: rgb(146, 255, 70);}
+.shape{margin-top: 10px; }
+.s{margin-left: 50px;width: 100px;padding-left: 30px;}
+.u{font-size: larger; ;}
+.rr{animation-delay: 0.5;animation-iteration-count: infinite;}
+.rr:hover{
+border-radius: 10%;border: 3px black solid;
+transition-duration: 1.5s;
+transform-style: preserve-3d;
+transition-property: all;
+}
+.an{color: green}
+.an:hover{color:white;
+  text-shadow: 2px 2px 4px #000000;}
+  .s{margin-top: 200px;}
+  .h:hover{
+color: green;
+
+  }
+  .c{color: green;
+    font-size: larger;
+}
+.r{
+  font-size: larger;color: rgba(0, 0, 0, 0.492);
+}
